@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+data/raw/2023-citibike-tripdata/
+data/raw/2023-citibike-tripdata_zips/
+*.zip
